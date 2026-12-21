@@ -1,0 +1,10 @@
+WordTango Software Dependency Record
+Library: @supabase/supabase-js
+Version: 2.121.0
+Source: Official npm registry
+Downloaded: 21 December 2026
+Package checksum verification: Passed
+File: supabase.js
+Size: 223499 bytes
+SHA256: 4EC3B7E87B1E41C3B11E62FF3A5A066BB8F35CC18A9F06EA97E03ED58952B782
+Purpose: Supabase authentication and cloud history
